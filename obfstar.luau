@@ -1,7 +1,7 @@
 if not game:IsLoaded()then game.Loaded:Wait()end do local a=game:GetService(
 'Players')while not a.LocalPlayer do a:GetPropertyChangedSignal('LocalPlayer'):
 Wait()end if not a.LocalPlayer:WaitForChild('PlayerGui',30)then error(
-'PlayerGui unavailable')end end local a='https://discord.gg/BCN2Fk44zU'local b={
+'PlayerGui unavailable')end end local a='https://discord.gg/kq59mnENns'local b={
 }local function c(d)return b[d]or d end local d=game:GetService(
 'UserInputService')local e=game:GetService('TweenService')local f=game:
 GetService('Players').LocalPlayer:WaitForChild('PlayerGui')local g=f:
